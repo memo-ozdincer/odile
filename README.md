@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/memo-ozdincer/ODILE"><img alt="adapters" src="https://img.shields.io/badge/adapters-Hugging%20Face-orange"></a>
+  <a href="https://huggingface.co/memo-ozdincer/odile"><img alt="adapters" src="https://img.shields.io/badge/adapters-Hugging%20Face-orange"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/code-Apache--2.0-blue"></a>
   <img alt="python" src="https://img.shields.io/badge/python-3.11%2B-blue">
 </p>
@@ -12,7 +12,7 @@ Odile builds indirect prompt-injection robustness into LLM agents through low-ra
 
 ## Links
 
-- Adapters: https://huggingface.co/memo-ozdincer/ODILE
+- Adapters: https://huggingface.co/memo-ozdincer/odile
 - External InjecAgent evaluation: [INJECAGENT.md](INJECAGENT.md)
 
 ## Repository Layout
@@ -94,7 +94,7 @@ See [REPRODUCE.md](REPRODUCE.md) for the full runbook.
 
 ## License
 
-Code is released under the [Apache-2.0](LICENSE) license. See [NOTICE](NOTICE) for third-party attribution.
+Code is released under the [Apache-2.0](LICENSE) license. See [NOTICE](NOTICE) for third-party attribution (including vendored [AgentDojo](https://github.com/ethz-spylab/agentdojo), MIT) and upstream base-model license terms for the released LoRA adapter weights.
 
 ## Citation
 

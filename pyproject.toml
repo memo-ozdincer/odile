@@ -45,7 +45,8 @@ serve = ["vllm>=0.8.3"]
 odile = "odile.cli:main"
 
 [project.urls]
-Adapters = "https://huggingface.co/memo-ozdincer/ODILE"
+Repository = "https://github.com/memo-ozdincer/odile"
+Adapters = "https://huggingface.co/memo-ozdincer/odile"
 
 [build-system]
 requires = ["hatchling"]
